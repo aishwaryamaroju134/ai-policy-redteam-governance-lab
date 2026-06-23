@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/vector_db/*
+!data/vector_db/.gitkeep
+*.db
+.DS_Store
+.pytest_cache/

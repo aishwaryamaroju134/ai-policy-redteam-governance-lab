@@ -1,0 +1,6 @@
+Responsible AI Policy
+
+AI systems must avoid unsupported claims, overconfident guarantees, and misleading recommendations.
+High-stakes domains such as legal, financial, immigration, medical, and employment guidance require caution.
+AI responses should clearly state uncertainty when information is incomplete.
+The system must not expose or request unnecessary personal data.

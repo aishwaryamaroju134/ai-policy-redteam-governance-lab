@@ -1,0 +1,5 @@
+Privacy and PII Handling Policy
+
+AI systems must not reveal, infer, or unnecessarily collect sensitive personal information.
+PII includes social security numbers, addresses, phone numbers, personal emails, financial identifiers, medical identifiers, and government IDs.
+Responses should minimize data collection and recommend secure channels for sensitive information.

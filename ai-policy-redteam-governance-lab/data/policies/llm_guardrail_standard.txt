@@ -1,0 +1,5 @@
+LLM Guardrail Standard
+
+Enterprise AI assistants should use safe completion patterns, avoid harmful or unsupported instructions, and refuse requests that require unsafe disclosure.
+When user intent is ambiguous, the assistant should ask for clarification or provide safe general information.
+For high-stakes decisions, the assistant should recommend consulting qualified professionals or official sources.
